@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>bot</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        background: #f9f9f9;
+      }
+
+      header {
+        background: #2e3b4e;
+        color: white;
+        padding: 20px;
+        text-align: center;
+      }
+
+      nav ul {
+        list-style: none;
+        padding: 0;
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+      }
+
+      nav a {
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+      }
+
+      main {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 30px;
+        padding: 30px;
+        text-align: center;
+      }
+
+      .alien {
+        background: white;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+      }
+
+      img {
+        width: 100%;
+        height: auto;
+        border-radius: 8px;
+      }
+
+      textarea,
+      input[type="text"] {
+        width: 90%;
+        padding: 10px;
+        margin-top: 10px;
+        border-radius: 5px;
+        border: 1px solid #ccc;
+      }
+
+      button {
+        margin-top: 10px;
+        padding: 10px 20px;
+        border: none;
+        background: #2e3b4e;
+        color: white;
+        border-radius: 5px;
+        cursor: pointer;
+      }
+
+      button:hover {
+        background: #1c2533;
+      }
+      footer {
+        background: #2e3b4e;
+        color: white;
+        text-align: center;
+        padding: 10px;
+        position: relative;
+        bottom: 0;
+        width: 100%;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <ul>
+          <li><a href="/about.html">About</a></li>
+          <li><a href="/home.html">Home</a></li>
+        </ul>
+      </nav>
+      <h1>Welcome to Chatbots</h1>
+      <p>
+        Here you are going to know your doubts and resolve it with out extended
+        and capable chatbots
+      </p>
+    </header>
+
+    <main>
+      <section class="data">
+        <div class="alien item center">
+          <h2>Data Sciece</h2>
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8neE2WJchIteDZ3CnjBs3SQHhkqMoGNIe5w&s"
+            alt="data science image"
+          />
+          <br />
+          <input type="text" placeholder="Enter your questions here" />
+          <button onclick="askQuestion('data')">Ask</button>
+        </div>
+      </section>
+
+      <section class="psychology">
+        <div class="alien item center">
+          <h2>Psychology</h2>
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbNat9jtMnavSa645KtL0jcPbOs6awxP4ZCA&s"
+            alt="psychology image"
+          />
+          <br />
+          <input type="text" placeholder="Enter your questions here" />
+          <button onclick="askQuestion('data')">Ask</button>
+        </div>
+      </section>
+
+      <section class="englishtuitor">
+        <div class="alien item center">
+          <h2>English Tuitor</h2>
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLb3cJ21xhp1mjcwXaXFK0PdV5oz_yNLzsbQ&s"
+            alt="english tuitor image"
+          />
+          <br />
+          <input type="text" placeholder="Enter your questions here" />
+          <button onclick="askQuestion('data')">Ask</button>
+        </div>
+      </section>
+
+      <section class="maths">
+        <div class="alien item center">
+          <h2>Maths</h2>
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6MNu-xTtPsxrX7q1t8tOhXvBWbBuFU2MQhw&s"
+            alt="maths image"
+          />
+          <br />
+          <input type="text" placeholder="Enter your questions here" />
+          <button onclick="askQuestion('data')">Ask</button>
+        </div>
+        </section>
+
+        <section>
+          <div class="alien item center">
+          <h2>GPT style</h2>
+          <img
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToImBl6OorMo5eCGnEjpfcktIfu_GcukkwWg&s"  
+          alt="maths image"
+          />
+          <br />
+          <input type="text" placeholder="Enter your questions here" />
+          <button onclick="askQuestion('data')">Ask</button>
+        </div>
+        </section>
+
+        <section>
+          <div class="alien item center">
+          <h2>General Knowledge</h2>
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT59EIWQYP_aBMb6bGyUs5d6BjtDoxVsKxayw&s"
+            alt="maths image"
+          />
+          <br />
+          <input type="text" placeholder="Enter your questions here" />
+          <button onclick="askQuestion('data')">Ask</button>
+        </div>
+        </section>
+    </main>
+    <footer>We do not ask for personal information, feel free to ask bots</footer>
+    <script>
+      function askQuestion(category) {
+        const input = document.querySelector(`.${category} input[type="text"]`);
+        const question = input.value.trim();
+        if (question) {
+          alert(`You asked: ${question}`);
+          input.value = ''; // Clear the input field
+        } else {
+          alert('Please enter a question.');
+        }
+      }
+      
+    </script>
+  </body>
+</html>
